@@ -191,7 +191,7 @@ describe('resolveBrand', () => {
     });
   });
 
-  it('loads no Nest code and returns null on this checkout', () => {
+  it('loads no Nest code and returns the 1Legion brand on this checkout', () => {
     const src = dirname(fileURLToPath(import.meta.url));
     const script = `
       import { registerHooks } from 'node:module';
@@ -205,13 +205,14 @@ describe('resolveBrand', () => {
         },
       });
       const { resolveBrand } = await import(${JSON.stringify(join(src, 'brand.ts'))});
-      process.stdout.write(String(resolveBrand({ env: ${JSON.stringify(NO_ROOT)} })));
+      process.stdout.write(String(resolveBrand({ env: ${JSON.stringify(NO_ROOT)} })?.name ?? null));
     `;
     const hook = join(src, '..', 'scripts', 'ts-source-hook.mjs');
     const out = execFileSync(process.execPath, ['--import', hook, '--input-type=module', '-e', script], {
       cwd: tmpdir(),
       stdio: ['ignore', 'pipe', 'ignore'],
     }).toString();
-    expect(out).toBe('null');
+    // This fork ships the 1Legion brand plugin (@1legion/hydra-brand).
+    expect(out).toBe('1Legion');
   });
 });

@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { Button } from './button';
 import { cn } from './utils';
 
-export type Theme = 'hydra-dark' | 'yellow' | 'blue' | 'green' | 'pink' | 'hydra-light' | 'solarized-light';
+export type Theme = '1legion' | 'hydra-dark' | 'yellow' | 'blue' | 'green' | 'pink' | 'hydra-light' | 'solarized-light';
 
 export interface ThemeOption {
   value: Theme;
@@ -14,6 +14,7 @@ export interface ThemeOption {
 }
 
 export const THEME_OPTIONS: ThemeOption[] = [
+  { value: '1legion', label: '1Legion', color: '#8F84FF', group: 'Dark' },
   { value: 'hydra-dark', label: 'Hydra Dark', color: '#ECEAFF', group: 'Dark' },
   { value: 'yellow', label: 'Gold', color: '#FFDC75', group: 'Dark' },
   { value: 'blue', label: 'Blue', color: '#6BC1FF', group: 'Dark' },
@@ -24,7 +25,7 @@ export const THEME_OPTIONS: ThemeOption[] = [
 ];
 
 const STORAGE_KEY = 'lab-theme';
-const DEFAULT_THEME: Theme = 'hydra-dark';
+const DEFAULT_THEME: Theme = '1legion';
 const VALID = new Set<string>(THEME_OPTIONS.map((t) => t.value));
 
 function readStored(): Theme {

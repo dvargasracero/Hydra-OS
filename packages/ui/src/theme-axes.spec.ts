@@ -15,8 +15,10 @@ const colors = css('colors.css');
 const styleRetro = css('style-retro.css');
 const styleModern = css('style-modern.css');
 const paletteSolarized = css('palette-solarized.css');
+const palette1legion = css('palette-1legion.css');
 const allStyles = [
   paletteSolarized,
+  palette1legion,
   themeBase,
   modes,
   colors,
@@ -169,6 +171,13 @@ describe('theme axes CSS', () => {
     const block = blockFor(paletteSolarized, "[data-color='solarized']");
     for (const token of NEUTRAL_TOKENS) {
       expect(block, `missing ${token} for solarized`).toContain(`${token}:`);
+    }
+  });
+
+  it('gives 1legion its own night-indigo neutrals', () => {
+    const block = blockFor(palette1legion, "[data-color='1legion']");
+    for (const token of NEUTRAL_TOKENS) {
+      expect(block, `missing ${token} for 1legion`).toContain(`${token}:`);
     }
   });
 

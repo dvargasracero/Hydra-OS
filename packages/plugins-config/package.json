@@ -52,6 +52,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@1legion/hydra-brand": "workspace:*",
     "@hydrahost/plugin-sdk": "workspace:*",
     "@hydrahost/plugin-webvm-terminal": "workspace:*",
     "@hydrahost/preset-recommended": "workspace:*",

@@ -19,7 +19,7 @@ export const Route = createRootRouteWithContext<RouterContext>()({
 
 function RootComponent() {
   return (
-    <ThemeProvider>
+    <ThemeProvider defaultStyle="modern" defaultColor="1legion">
       <TanStackDevtools config={{ customTrigger: <DevtoolsTrigger /> }} />
       <Outlet />
       <Toaster position="bottom-right" richColors closeButton />

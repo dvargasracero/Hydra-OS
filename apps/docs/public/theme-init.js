@@ -26,7 +26,7 @@
     }
 
     var STYLES = ['retro', 'modern'];
-    var COLORS = ['violet', 'blue', 'green', 'pink', 'gold', 'solarized'];
+    var COLORS = ['1legion', 'violet', 'blue', 'green', 'pink', 'gold', 'solarized'];
     var MODES = ['dark', 'light', 'system'];
 
     var style = valid(localStorage.getItem('brokkr-style'), STYLES);

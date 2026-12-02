@@ -40,7 +40,7 @@ describe('ThemeSettingsPanel', () => {
   it('marks the current selection on every axis (dark, retro, violet)', () => {
     expect(pressed('Mode')).toEqual([1]);
     expect(pressed('Style')).toEqual([0]);
-    expect(pressed('Color')).toEqual([0]);
+    expect(pressed('Color')).toEqual([THEME_COLORS.findIndex((c) => c.value === 'violet')]);
   });
 
   it('switches mode and reflects it on <html>', () => {

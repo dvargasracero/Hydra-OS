@@ -39,6 +39,7 @@ const STYLE_META: Record<ThemeStyle, Omit<ThemeStyleOption, 'value'>> = {
 };
 
 const COLOR_META: Record<ThemeColor, Omit<ThemeColorOption, 'value'>> = {
+  '1legion': { label: '1Legion', swatchDark: '#7466f5', swatchLight: '#5b4be0' },
   violet: { label: 'Violet', swatchDark: '#857cff', swatchLight: '#635bff' },
   blue: { label: 'Blue', swatchDark: '#6bc1ff', swatchLight: '#2563eb' },
   green: { label: 'Green', swatchDark: '#53ff99', swatchLight: '#15803d' },

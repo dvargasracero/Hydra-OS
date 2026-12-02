@@ -7,7 +7,8 @@
    The shared mapping below turns the seeds into the accent family with the
    retro mapping; style-modern.css remaps accent/dim onto the mid/deep seeds.
    Adding a stock color = one seed block here + one THEME_COLORS entry in
-   theme-provider.tsx. Solarized also sets its own neutrals (palette-solarized.css). */
+   theme-provider.tsx. Solarized and 1Legion also set their own neutrals (palette-solarized.css,
+   palette-1legion.css). */
 :root {
   --seed-accent-strong: #a19af6;
   --seed-accent: #857cff;
@@ -23,6 +24,13 @@
   --color-active-bar: var(--color-accent);
   --color-glow-cyan: var(--color-accent);
   --color-glow-cyan-light: var(--color-accent-dim);
+}
+
+[data-color='1legion'] {
+  /* 1legion.com violet-400 / -500 / -600 */
+  --seed-accent-strong: #8f84ff;
+  --seed-accent: #7466f5;
+  --seed-accent-deep: #5b4be0;
 }
 
 [data-color='violet'] {

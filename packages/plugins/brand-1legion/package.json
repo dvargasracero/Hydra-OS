@@ -1,0 +1,32 @@
+{
+  "name": "@1legion/hydra-brand",
+  "private": true,
+  "version": "0.1.0",
+  "description": "1Legion brand for Hydra OS: product name, wordmark, mark, ASCII art and favicons.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    "./brand": {
+      "types": "./brand.d.ts",
+      "default": "./brand.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "hydraos": {
+    "id": "brand-1legion",
+    "enable": true,
+    "brand": {
+      "name": "1Legion",
+      "entry": "./brand",
+      "icons": "./icons"
+    }
+  },
+  "files": [
+    "brand.js",
+    "brand.d.ts",
+    "icons"
+  ],
+  "peerDependencies": {
+    "react": ">=19"
+  }
+}

@@ -34,7 +34,7 @@ function term(slug: string, label?: string): string {
 export const ORIENTATION_STEPS: TourStep[] = [
   {
     route: OVERVIEW,
-    title: 'Welcome to Hydra OS Sim',
+    title: 'Welcome to the 1Legion Lab',
     description:
       "This is the testing control center for the Hydra OS fleet. You are on <b>Overview</b>, the page the cockpit opens on. Take ~10 minutes and I'll walk you through the layout — every sidebar section and the controls you'll use most on the Stack page. " +
       'Underlined words are wiki links — <b>hover</b> one for a quick definition, or <b>click</b> it to open the wiki in a new tab. ' +
@@ -51,7 +51,7 @@ export const ORIENTATION_STEPS: TourStep[] = [
   {
     route: STACK,
     element: '[data-tour="brand"]',
-    title: 'Home — Hydra OS Sim',
+    title: 'Home — 1Legion Lab',
     description:
       'The brand mark anchors the header. Everything you do happens inside this single-page cockpit; there is no page reload as you move between sections.',
     side: 'bottom',
